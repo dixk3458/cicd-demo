@@ -69,7 +69,7 @@ pipeline {
                     kubectl rollout status \
                       deployment/cicd-demo \
                       -n ${K8S_NAMESPACE} \
-                      --timeout=120s
+                      --timeout=300s
                 '''
             }
         }
